@@ -1,6 +1,6 @@
 from Modelos.cliente import cliente
 from Modelos.Producto import Producto
-from Servivios.restaurante import Restaurante
+from Servicios.restaurante import Restaurante
 
 """Este es el archivo principal del programa. Aquí se crean 
 instancias de las clases cliente, Producto y Restaurante, y se
