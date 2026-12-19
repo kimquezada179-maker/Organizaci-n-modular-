@@ -102,5 +102,5 @@ La modularización consiste en dividir un programa en archivos y componentes con
 
 Separar responsabilidades facilita la comprensión, el mantenimiento y la reutilización del código. Cada componente puede modificarse o probarse sin afectar directamente a los demás. Además, esta organización permite que el proyecto crezca de manera ordenada.
 
-##Autor
+## Autor
 >Kimberly Gissel Quezada Armijos
